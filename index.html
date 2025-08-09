@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-Do List with More Features</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+  <div class="bg-white shadow-lg rounded-lg p-6 w-full max-w-md">
+    <h1 class="text-3xl font-bold text-center text-gray-800 mb-6">My Advanced To-Do List</h1>
+    <div class="flex mb-4">
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="Add a new task..."
+        class="flex-grow border border-gray-300 rounded-l-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+      <button
+        id="add-btn"
+        class="bg-blue-600 text-white px-4 py-2 rounded-r-md hover:bg-blue-700 transition"
+      >
+        Add
+      </button>
+    </div>
+
+    <ul id="todo-list" class="space-y-3 mb-4"></ul>
+
+    <button
+      id="clear-btn"
+      class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-600 transition"
+    >
+      Clear All Tasks
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
